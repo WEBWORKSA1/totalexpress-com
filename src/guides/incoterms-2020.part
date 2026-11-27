@@ -1,0 +1,41 @@
+<!--META {"slug":"incoterms-2020","title":"Incoterms 2020 in plain language","desc":"All 11 Incoterms explained simply: who pays for what, where risk passes, which terms suit containers, and the mistakes that cause disputes.","read":8,"related":["tools/incoterms.html","tools/landed-cost-calculator.html"],"faq":[["Do Incoterms decide who owns the goods?","No. Incoterms cover delivery, costs and risk. Ownership, payment and what happens if goods are defective are set by the sales contract."],["Should I still use FOB for container shipments?","The ICC recommends FCA for containers, because risk under FOB only passes when goods are on board, long after the seller hands the container to the terminal."]]} -->
+<p>Incoterms are the International Chamber of Commerce's three-letter trade terms. Put one in a quote or sales contract, with a named place, and both sides know who arranges each leg, who pays for it, who clears customs, and when the risk of loss passes from seller to buyer. The current edition is <b>Incoterms 2020</b>.</p>
+
+<h2>Always add a named place</h2>
+<p>"FOB" on its own is ambiguous. "FOB Ningbo" or "DAP 1200 Industrial Ave, Dallas" isn't. The named place decides where the seller's job ends.</p>
+
+<h2>Terms for any mode of transport</h2>
+<table>
+<tr><th>Term</th><th>Seller delivers</th><th>Risk passes</th></tr>
+<tr><td><b>EXW</b>, Ex Works</td><td>Goods made available at its premises, not loaded</td><td>At the seller's premises</td></tr>
+<tr><td><b>FCA</b>, Free Carrier</td><td>To the buyer's carrier at a named place, export-cleared</td><td>On handover to that carrier</td></tr>
+<tr><td><b>CPT</b>, Carriage Paid To</td><td>Pays carriage to the destination</td><td>On handover to the first carrier</td></tr>
+<tr><td><b>CIP</b>, Carriage and Insurance Paid To</td><td>As CPT, plus all-risks insurance</td><td>On handover to the first carrier</td></tr>
+<tr><td><b>DAP</b>, Delivered at Place</td><td>To the named place, ready for unloading</td><td>On arrival at that place</td></tr>
+<tr><td><b>DPU</b>, Delivered at Place Unloaded</td><td>To the named place, unloaded</td><td>After unloading</td></tr>
+<tr><td><b>DDP</b>, Delivered Duty Paid</td><td>To the named place, import-cleared, duties paid</td><td>On arrival at that place</td></tr>
+</table>
+
+<h2>Terms for sea and inland waterway only</h2>
+<table>
+<tr><th>Term</th><th>Seller delivers</th><th>Risk passes</th></tr>
+<tr><td><b>FAS</b>, Free Alongside Ship</td><td>Alongside the vessel at the port of shipment</td><td>Alongside the ship</td></tr>
+<tr><td><b>FOB</b>, Free on Board</td><td>On board the vessel at the port of shipment</td><td>On board</td></tr>
+<tr><td><b>CFR</b>, Cost and Freight</td><td>Pays freight to the destination port</td><td>On board at origin</td></tr>
+<tr><td><b>CIF</b>, Cost, Insurance and Freight</td><td>As CFR, plus minimum insurance</td><td>On board at origin</td></tr>
+</table>
+
+<h2>The C-term trap</h2>
+<p>With CFR, CIF, CPT and CIP, the seller pays for transport to the destination, but risk passes at <em>origin</em>. If the container falls overboard mid-ocean, the buyer bears the loss, not the seller who paid the freight. Buyers on C-terms should check what insurance actually covers. CIF requires only minimum cover (Institute Cargo Clauses C), while CIP in the 2020 rules requires all-risks cover (Clauses A).</p>
+
+<h2>Other common mistakes</h2>
+<ul>
+<li><b>FOB for containers.</b> Container freight is handed to a terminal days before loading, but FOB risk only passes on board. FCA fits better.</li>
+<li><b>EXW for exports.</b> On paper the buyer handles export clearance, but many countries require the exporter's own details on the export filing. FCA is often more practical.</li>
+<li><b>DDP into a country where you can't act as importer.</b> The seller must be able to clear and pay import VAT, which may require local registration.</li>
+<li><b>Ignoring terminal charges.</b> Destination terminal handling can surprise buyers on C-terms. Agree in writing who pays.</li>
+</ul>
+
+<h2>Which term should you use?</h2>
+<ul><li><b>Importers who control their own freight:</b> FCA (any mode) or FOB (bulk and breakbulk sea).</li><li><b>Sellers who want to offer a delivered price:</b> DAP, or DDP when they can handle import formalities.</li><li><b>E-commerce shipping to consumers:</b> DDP avoids surprise duty bills on delivery.</li></ul>
+<p>Use the <a href="../tools/incoterms.html">Incoterms explorer</a> to see the cost split for each term at a glance.</p>

@@ -1,0 +1,48 @@
+<!--META {"slug":"tracking-numbers-explained","title":"How tracking numbers work, and how to tell who has your parcel","desc":"Parcel, postal, container and air waybill numbers decoded: what each part means, how check digits catch typos, and why one parcel can have two numbers.","read":8,"related":["track","tools/dimensional-weight-calculator.html"],"faq":[["Can two carriers use the same tracking number format?","Yes. Plain 10-, 12- and 15-digit numbers are used by several carriers, so a format alone can't always settle it. Distinctive prefixes like 1Z (UPS) or TBA (Amazon) and check-digit formats like postal S10 numbers can."],["Why did my tracking number change?","Economy and cross-border services often hand the parcel to another carrier for the final leg. The new carrier's number usually appears in the original tracking history."]]} -->
+<p>A tracking number looks like a random string, but most formats follow strict rules. Once you know them, you can usually tell who has a parcel, what kind of service it's on, and whether the number was copied correctly, all before opening a single carrier website.</p>
+
+<h2>Why every carrier has its own format</h2>
+<p>Each carrier designed its barcode system for its own scanning network, years before universal trackers existed. Some numbers carry meaning. A UPS number includes the shipper's account and service level, and a postal S10 number names the country that accepted the item. Others are plain sequences. The more structure a format has, the more confidently it can be identified.</p>
+
+<h2>The big parcel formats</h2>
+<table>
+<tr><th>Format</th><th>Example</th><th>Carrier</th></tr>
+<tr><td>1Z + 16 letters and digits</td><td class="mono">1Z999AA10123456784</td><td>UPS. The 1Z prefix is unique, so this is the strongest signal of all</td></tr>
+<tr><td>22 digits starting 92, 93, 94 or 95</td><td class="mono">9400 1000 0000 0000 0000 00</td><td>USPS (Priority Mail, Ground Advantage, Certified Mail)</td></tr>
+<tr><td>420 + ZIP code + 22 digits</td><td class="mono">420 90210 9400…</td><td>USPS, scanned from the full label barcode</td></tr>
+<tr><td>12 or 15 digits</td><td class="mono">123456789012</td><td>Usually FedEx; also used by some other carriers</td></tr>
+<tr><td>TBA + 12 digits</td><td class="mono">TBA123456789000</td><td>Amazon Logistics</td></tr>
+<tr><td>10 digits</td><td class="mono">1234567890</td><td>Often DHL Express</td></tr>
+</table>
+<p>When you scan a USPS label with a phone, the barcode often includes "420" and the destination ZIP code in front of the tracking number. The extra digits are routing data, not part of the number. A good tracker strips them or recognizes the long form.</p>
+
+<h2>International postal numbers (UPU S10)</h2>
+<p>National posts that exchange international mail use the Universal Postal Union's S10 standard: <b>two letters, eight digits, one check digit and a two-letter country code</b>, such as <span class="mono">RB123456785CN</span>.</p>
+<ul>
+<li><b>First letter, the service.</b> E means EMS express, C a parcel, R registered mail, and L a tracked letter or small packet.</li>
+<li><b>Eight digits</b> are the serial number.</li>
+<li><b>Ninth digit, the check digit.</b> It's calculated from the serial using weights 8, 6, 4, 2, 3, 5, 9, 7, then 11 minus the remainder after dividing by 11.</li>
+<li><b>Last two letters, the origin post.</b> CN is China Post, GB is Royal Mail, US is USPS, and so on.</li>
+</ul>
+<p>The same number works with both the origin and destination posts. A parcel from China to Canada can be tracked on China Post's site until export and on Canada Post's site after arrival.</p>
+
+<h2>Ocean container numbers (ISO 6346)</h2>
+<p>Every shipping container carries an 11-character code like <span class="mono">MSKU1234565</span>: a three-letter <b>owner code</b>, an equipment category letter (U for freight containers), six serial digits and a check digit. The owner prefix often identifies the shipping line. MSKU belongs to Maersk, for example. Containers owned by leasing companies (prefixes like TGHU or TCNU) can be on any line, so for those you need the booking or bill of lading number.</p>
+<p>The check digit is computed by converting letters to numbers (skipping multiples of 11), weighting each position by a power of two, and taking the remainder after dividing by 11. It catches almost every single-character typo.</p>
+
+<h2>Air waybills</h2>
+<p>Air cargo is tracked by an 11-digit air waybill (AWB) number such as <span class="mono">176-12345675</span>. The first three digits are the IATA airline prefix (176 is Emirates), and the last digit is a check digit: the remainder when the seven-digit serial is divided by 7. If you have an AWB from a forwarder, the prefix tells you whose cargo site to use.</p>
+
+<h2>When a number matches more than one carrier</h2>
+<p>A plain 12-digit number could be FedEx, a DHL Paket parcel in Germany or a Purolator shipment in Canada. A good tracker ranks the candidates instead of guessing. Distinctive prefixes and passing check digits come first, generic lengths last. Your order confirmation almost always names the carrier, so check it if the top suggestion doesn't find the parcel.</p>
+
+<h2>Why one parcel can have two numbers</h2>
+<p>Cheap cross-border services, such as many marketplace orders from Asia, are carried by a consolidator to the destination country and then handed to a local carrier for delivery. The local carrier may issue its own number. Look in the original tracking history for lines like "handed over to" or "last-mile tracking number". That second number is the one your local post office or courier will recognize.</p>
+
+<h2>Quick checklist</h2>
+<ol>
+<li>Remove spaces and dashes, then paste the number into a universal tracker.</li>
+<li>If a check digit fails, re-copy the number from the original email. One wrong character is the usual culprit.</li>
+<li>If nothing matches, look up the carrier named in your order and use its official page.</li>
+<li>For international mail, try the destination post once the item has been exported.</li>
+</ol>

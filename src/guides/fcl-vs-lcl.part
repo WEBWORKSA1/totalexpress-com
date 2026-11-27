@@ -1,0 +1,33 @@
+<!--META {"slug":"fcl-vs-lcl","title":"Ocean freight: FCL vs LCL and choosing a container","desc":"How full-container and less-than-container ocean freight are priced, the break-even volume, container sizes, transit, demurrage and documents.","read":8,"related":["tools/cbm-calculator.html","tools/incoterms.html","tools/landed-cost-calculator.html"],"faq":[["What does W/M mean on an LCL quote?","Weight or measure: the forwarder charges per cubic metre or per 1,000 kg, whichever is greater. One CBM weighing 300 kg is 1 W/M; one CBM weighing 1,400 kg is 1.4 W/M."],["What are demurrage and detention?","Demurrage is charged when a full container stays at the port terminal beyond the free days. Detention is charged when you keep the line's container outside the terminal too long. Both are daily and escalate quickly."]]} -->
+<p>Ocean freight is the cheapest way to move goods internationally per kilo, but the choice between a full container and a shared one changes cost, transit time and risk. Here's how to decide.</p>
+
+<h2>FCL: full container load</h2>
+<p>You book a whole container. It's loaded at your supplier (or a warehouse), sealed, and not opened again until customs or the consignee does it. You pay per container, plus origin and destination charges: terminal handling, documentation and trucking (drayage) at each end.</p>
+<ul><li><b>Best for:</b> about 13–15 m³ or more, fragile goods, high-value cargo, and speed.</li><li><b>Watch out for:</b> demurrage and detention if you can't unload within the free days.</li></ul>
+
+<h2>LCL: less than container load</h2>
+<p>Your cargo shares a container with other shippers. A forwarder consolidates it at a container freight station (CFS) at origin and deconsolidates it at destination. You pay per <b>W/M</b>: cubic metres or tonnes, whichever is greater, plus CFS and handling charges.</p>
+<ul><li><b>Best for:</b> small shipments, from one pallet to roughly 13 m³.</li><li><b>Watch out for:</b> extra handling (more damage risk), several extra days for consolidation, and the fact that one shipper's customs problem can delay the whole container.</li></ul>
+
+<h2>The break-even point</h2>
+<p>Because LCL is priced per cubic metre and FCL per box, there's a volume where a 20′ container costs the same as LCL. On many lanes that point falls around <b>13–15 m³</b>, but it moves with market rates. When you're near it, get both quotes. Use the <a href="../tools/cbm-calculator.html">CBM calculator</a> to total your cartons and see how full each container would be.</p>
+
+<h2>Container sizes at a glance</h2>
+<table>
+<tr><th>Type</th><th>Internal volume</th><th>Practical load</th><th>Good for</th></tr>
+<tr><td>20′ standard</td><td>~33 m³</td><td>~25–28 m³</td><td>Heavy, dense cargo</td></tr>
+<tr><td>40′ standard</td><td>~67 m³</td><td>~55–58 m³</td><td>General cargo</td></tr>
+<tr><td>40′ high cube</td><td>~76 m³</td><td>~65–68 m³</td><td>Light, bulky cargo</td></tr>
+<tr><td>Reefer (20′/40′)</td><td>Slightly less than dry</td><td>Varies</td><td>Temperature-controlled goods</td></tr>
+</table>
+<p>Heavy cargo fills a 20′ by weight before it fills by volume, because road weight limits at origin and destination often bind before the container's own payload rating does.</p>
+
+<h2>Transit time</h2>
+<p>Port-to-port time depends on the route and on schedule reliability. LCL adds consolidation and deconsolidation, often several days at each end. Port congestion, canal and strait disruptions and blank sailings can add weeks, so build buffer stock if the shipment is critical.</p>
+
+<h2>Documents you'll need</h2>
+<ul><li>Commercial invoice and packing list</li><li>Bill of lading (issued by the line or the forwarder)</li><li>Certificate of origin, if claiming preferential duty</li><li>Importer security filings where required, such as ISF (10+2) for US imports, filed before loading</li></ul>
+
+<h2>Booking checklist</h2>
+<ol><li>Agree the <a href="incoterms-2020.html">Incoterm</a> with your supplier, which decides who books freight.</li><li>Measure cartons and total the CBM and gross weight.</li><li>Get LCL and FCL quotes, and compare all-in door-to-door costs, not just ocean freight.</li><li>Confirm free days at destination and plan unloading.</li><li>Line up a customs broker before the vessel arrives.</li></ol>
+<p>Ready to price it? <a href="../quote.html?mode=ocean">Request ocean freight quotes</a>.</p>

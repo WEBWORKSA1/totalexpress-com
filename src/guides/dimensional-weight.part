@@ -1,0 +1,32 @@
+<!--META {"slug":"dimensional-weight","title":"Dimensional weight: why a big, light box costs more","desc":"How carriers calculate DIM weight, the divisors UPS, FedEx, USPS and DHL use, worked examples, and five ways to stop paying to ship air.","read":7,"related":["tools/dimensional-weight-calculator.html","tools/package-size-checker.html"],"faq":[["Is DIM weight applied to every package?","UPS and FedEx apply it to all packages. USPS applies it only to parcels larger than one cubic foot on Priority Mail, Priority Mail Express and Ground Advantage."],["Can I negotiate the DIM divisor?","Yes. Higher-volume shippers can often negotiate a larger divisor (for example 166 or 194 instead of 139), which lowers DIM weight on every package."]]} -->
+<p>If you've ever paid more to ship a lampshade than a box of books, you've met dimensional weight. Carriers price by the space a package takes up as well as by what it weighs, and the higher of the two becomes the <b>billable weight</b>.</p>
+
+<h2>The formula</h2>
+<p><b>Dimensional weight = length × width × height ÷ DIM divisor.</b></p>
+<p>The divisor converts volume into a notional weight. In inches and pounds, UPS and FedEx daily rates use <b>139</b>; USPS uses <b>166</b> for boxes larger than one cubic foot. In centimetres and kilograms, express carriers commonly use <b>5,000</b>, and air freight uses <b>6,000</b>.</p>
+
+<h3>Worked example</h3>
+<p>An 18 × 14 × 10 inch box of pillows weighs 8 lb on the scale.</p>
+<ul><li>Volume: 18 × 14 × 10 = 2,520 cubic inches</li><li>UPS/FedEx DIM weight: 2,520 ÷ 139 = 18.1, rounded up to <b>19 lb</b></li><li>USPS DIM weight: 2,520 ÷ 166 = 15.2, rounded up to <b>16 lb</b></li></ul>
+<p>The billable weight is 19 lb with UPS or FedEx, more than double the actual weight. Swap to a 16 × 12 × 8 inch box (1,536 in³) and the UPS DIM weight falls to 12 lb.</p>
+
+<h2>Rounding rules matter</h2>
+<p>US carriers round each measurement to the nearest whole inch before multiplying, then round the result up to the next pound. DHL and most metric carriers measure in centimetres and round up to the next half kilogram. Measure at the widest points, including bulges and handles. A carrier's automated dimensioner will.</p>
+
+<h2>Why carriers do this</h2>
+<p>Trucks and aircraft fill up by volume long before they hit weight limits on many routes. E-commerce made the problem worse: oversized boxes padded with air. UPS and FedEx extended dimensional pricing to all ground packages in 2015, and it has shaped packaging decisions ever since.</p>
+
+<h2>Five ways to cut billable weight</h2>
+<ol>
+<li><b>Right-size every box.</b> Stock three or four box sizes that fit your best sellers closely. Height is usually the easiest dimension to cut.</li>
+<li><b>Use poly mailers for soft goods.</b> Clothing in a mailer under one cubic foot avoids USPS DIM pricing completely.</li>
+<li><b>Look at cubic pricing.</b> USPS Priority Mail Cubic, available through many shipping platforms, prices small heavy parcels by volume tier rather than weight.</li>
+<li><b>Negotiate the divisor.</b> Moving from 139 to 166 cuts DIM weight by about 16% on every package. It's often worth more than a headline rate discount.</li>
+<li><b>Consolidate orders.</b> One slightly larger box usually bills less than two DIM-priced boxes.</li>
+</ol>
+
+<h2>DIM weight on international and freight shipments</h2>
+<p>International express shipments almost always use dimensional pricing. Air freight uses the same idea, called <em>chargeable weight</em>, with a 6,000 cm³/kg divisor. LTL freight doesn't use DIM weight directly, but density drives freight class, which has the same effect: light, bulky freight costs more per pound.</p>
+
+<h2>Check before you buy the label</h2>
+<p>Run the numbers in the <a href="../tools/dimensional-weight-calculator.html">dimensional weight calculator</a>. It shows billable weight for each carrier rule and the tallest box that still bills at actual weight.</p>

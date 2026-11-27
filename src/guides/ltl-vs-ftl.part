@@ -1,0 +1,27 @@
+<!--META {"slug":"ltl-vs-ftl","title":"LTL, partial or full truckload: choosing the right mode","desc":"When to book less-than-truckload, volume or partial truckload, or a dedicated truck: weight ranges, cost drivers, transit and damage trade-offs.","read":7,"related":["quote","tools/freight-class-calculator.html","tools/pallet-calculator.html"],"faq":[["How many pallets fit in a 53-foot trailer?","Typically 26 standard 48 × 40 in pallets loaded two wide on the floor, or more if pallets can be stacked and weight allows."],["Is LTL always cheaper than a full truckload?","Not always. Once a shipment fills a large part of the trailer, often 10 or more pallets, a partial or full truckload quote can match or beat LTL and arrive faster."]]} -->
+<p>Once a shipment outgrows parcel limits (roughly 150 lb per piece), it moves as freight. The question becomes how much of a truck you need, and the answer can swing the price by hundreds of dollars.</p>
+
+<h2>Less than truckload (LTL)</h2>
+<p>LTL carriers combine shipments from many customers in one trailer, moving them through a network of terminals. You pay for the space and weight you use, based on <a href="freight-class-2025.html">freight class</a>, weight and lane. LTL typically suits shipments from about <b>150 to 10,000 lb</b>, or one to six pallets.</p>
+<ul><li><b>Strengths:</b> cost-efficient for small loads; scheduled networks; tracking by PRO number.</li><li><b>Trade-offs:</b> more handling at terminals means more damage risk; transit is slower and less precise than a dedicated truck; accessorial fees add up.</li></ul>
+
+<h2>Volume LTL and partial truckload</h2>
+<p>Between LTL and a full truck sits <b>partial truckload</b>: typically six to eighteen pallets, or roughly 5,000 to 25,000 lb, priced on space and weight rather than class. The freight often stays on one truck from pickup to delivery, so there's less handling. Many LTL carriers also offer "volume LTL" quotes for large shipments that would otherwise be priced punitively by class.</p>
+
+<h2>Full truckload (FTL)</h2>
+<p>A full truckload books a whole trailer for one shipper. A 53-foot dry van commonly takes <b>26 standard pallets</b> two wide on the floor, with a legal payload in the low-to-mid 40,000 lb range depending on the truck and the state. Pricing is per mile or per load, driven by lane demand and the spot market, not by class.</p>
+<ul><li><b>Strengths:</b> fastest transit, no terminal handling, and pickup and delivery times you choose.</li><li><b>Trade-offs:</b> you pay for the whole trailer even if it's half empty, and spot rates can move sharply week to week.</li></ul>
+
+<h2>Equipment choices</h2>
+<table><tr><th>Equipment</th><th>Use it for</th></tr><tr><td>Dry van</td><td>Most palletized and boxed freight</td></tr><tr><td>Reefer</td><td>Temperature-controlled food, pharma, plants</td></tr><tr><td>Flatbed / step deck</td><td>Machinery, steel, building materials, oversized items</td></tr><tr><td>Box truck with liftgate</td><td>Deliveries to locations without a loading dock</td></tr></table>
+
+<h2>A simple decision guide</h2>
+<ol>
+<li><b>1–6 pallets, under 10,000 lb, not time-critical:</b> LTL.</li>
+<li><b>6–18 pallets, or fragile freight you want handled less:</b> get both volume LTL and partial truckload quotes.</li>
+<li><b>Trailer more than half full, time-critical or high value:</b> full truckload.</li>
+<li><b>No dock at either end:</b> add liftgate, or book a box truck.</li>
+</ol>
+
+<h2>Getting accurate quotes</h2>
+<p>Freight quotes are only as good as the details behind them. Give exact pallet dimensions and weights, the class or commodity, location types (business with dock, residence, construction site) and every accessorial you'll need. The <a href="../quote.html">quote request form</a> asks for exactly these fields and sends them to carriers and brokers that cover your lane.</p>

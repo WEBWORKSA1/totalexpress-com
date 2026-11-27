@@ -1,0 +1,32 @@
+<!--META {"slug":"ship-internationally","title":"How to ship internationally without customs delays","desc":"A step-by-step checklist for international parcels and freight: restrictions, HS codes, honest values, customs forms, who pays duties, batteries and packaging.","read":9,"related":["tools/commercial-invoice-generator.html","tools/landed-cost-calculator.html","tools/incoterms.html"],"faq":[["What's the difference between CN22 and CN23?","Both are postal customs declarations. CN22 is the short form for low-value items (up to 300 SDR under UPU rules); CN23 is the full declaration used above that value or when required by the destination."],["Can I write 'gift' to avoid duties?","Only if it's genuinely a gift between individuals. Many countries tax gifts above an allowance, and misdeclaring a sale as a gift can lead to fines and seizure."]]} -->
+<p>Most international shipping delays have nothing to do with planes or ships. They happen at customs, because of a vague description, a missing invoice or a value that doesn't add up. This checklist works for parcels and freight alike.</p>
+
+<h2>1. Check that the item can go</h2>
+<p>Every destination publishes prohibited and restricted items. Common trouble spots are lithium batteries, perfume and aerosols (flammable), food and plants, medicines, weapons parts, and anything made from protected species. Carriers add their own restrictions on top of the law. Check both the destination customs authority and the carrier's prohibited-items list before you pack.</p>
+
+<h2>2. Classify the goods</h2>
+<p>Customs classifies goods using the <b>Harmonized System (HS)</b>. The first six digits are the same in every member country; countries add more digits for their own tariff. The code decides the duty rate and whether other agencies (food, health, telecoms) need to see the shipment. Use the destination's official tariff search, and describe items the way the tariff does: "men's cotton knitted T-shirts", not "clothing".</p>
+
+<h2>3. Declare a true value</h2>
+<p>Declare what was actually paid, or a fair market value for gifts and samples, in a stated currency. Undervaluation is the most common reason customs opens a parcel. Customs officers see the same products every day and know roughly what they cost.</p>
+
+<h2>4. Complete the right paperwork</h2>
+<ul>
+<li><b>Postal items:</b> a CN22 (low value) or CN23 customs declaration, usually filled in online when you buy postage.</li>
+<li><b>Courier and freight:</b> a <a href="../tools/commercial-invoice-generator.html">commercial invoice</a> listing exporter, importer, description, HS code, quantity, unit value, origin, Incoterm and reason for export, signed and dated.</li>
+<li><b>Ocean and air freight:</b> add a packing list, plus a certificate of origin if you're claiming a free-trade-agreement rate.</li>
+<li><b>Importer IDs:</b> EU and UK shipments for businesses need an EORI number. Many countries require the recipient's tax ID or phone number on the paperwork.</li>
+</ul>
+
+<h2>5. Decide who pays duties and taxes</h2>
+<p>With <b>DAP</b> (delivered at place), the recipient pays duties and import VAT on delivery, and parcels can be refused if the bill surprises them. With <b>DDP</b> (delivered duty paid), the sender pays, which gives a better customer experience but requires you to estimate costs up front. Use the <a href="../tools/landed-cost-calculator.html">landed cost calculator</a> to see the difference, and read <a href="incoterms-2020.html">Incoterms in plain language</a> for freight.</p>
+<p>Duty-free thresholds (de minimis) differ by country and have been changing quickly. The United States, for example, suspended its $800 de minimis exemption for commercial shipments from all countries in 2025. Check the current rule for your destination rather than relying on old rules of thumb.</p>
+
+<h2>6. Handle batteries properly</h2>
+<p>Lithium batteries are regulated as dangerous goods in air transport. Batteries installed in or packed with equipment can often travel by courier with the right marking and documentation. Loose spare lithium batteries usually can't go in ordinary international mail. Ask your carrier which battery services you're allowed to use before shipping.</p>
+
+<h2>7. Pack for a longer journey</h2>
+<p>International parcels are handled many more times than domestic ones. Use a new, strong box, at least 5 cm (2 in) of cushioning on every side, and the H-taping method. Put a copy of the invoice and the recipient's address inside the box as well. See the full <a href="packing-guide.html">packing guide</a>.</p>
+
+<h2>8. Track and communicate</h2>
+<p>Share the tracking number with the recipient and explain who pays what. If the shipment is held, the carrier usually contacts the importer for missing information or payment, so ask recipients to watch for those messages. Quiet tracking for several days between export and arrival is normal; see <a href="lost-package.html">what to do when a package is late</a>.</p>

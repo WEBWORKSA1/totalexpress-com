@@ -1,0 +1,41 @@
+<!--META {"slug":"freight-class-2025","title":"Freight class after the 2025 NMFC changes","desc":"What NMFC freight class is, the four factors behind it, the 13-tier density scale in force since July 2025, and how to avoid costly reclasses.","read":8,"related":["tools/freight-class-calculator.html","tools/pallet-calculator.html"],"faq":[["What are the new freight classes 50 and 55?","Under the 13-subprovision density scale, freight of 35 to under 50 pounds per cubic foot is class 55, and 50 PCF or more is class 50. Class 60 now covers 30 to under 35 PCF."],["What is a reclass?","A carrier inspects or re-measures your freight and bills it at a different class than your bill of lading shows. That usually means a higher charge and sometimes an inspection fee."]]} -->
+<p>If you ship pallets in the United States, freight class decides a large part of your bill. Get it wrong and the carrier will correct it for you, at your expense. Here's how class works today, including the changes that took effect on <b>19 July 2025</b>.</p>
+
+<h2>What freight class is</h2>
+<p>The National Motor Freight Classification (NMFC), maintained by the National Motor Freight Traffic Association (NMFTA), assigns every commodity moving by less-than-truckload (LTL) carrier to one of 18 classes, from <b>50</b> to <b>500</b>. Low classes are dense, durable and easy to handle; high classes are light, fragile or awkward. Carrier rate tables are built by class, so moving from class 70 to class 100 can raise the price substantially on the same lane and weight.</p>
+
+<h2>The four factors</h2>
+<ol>
+<li><b>Density</b>: pounds per cubic foot (PCF). For most freight, this is the factor that decides the class.</li>
+<li><b>Stowability</b>: whether it can be loaded with other freight. Hazmat, excessive weight or odd shapes reduce it.</li>
+<li><b>Handling</b>: whether it needs special care or equipment.</li>
+<li><b>Liability</b>: its value and its susceptibility to theft or damage.</li>
+</ol>
+
+<h2>What changed in 2025</h2>
+<p>NMFC Docket 2025-1 simplified many commodity listings and moved them onto a standard density scale. The scale itself grew from 11 tiers to <b>13</b>, adding classes 55 and 50 at the dense end:</p>
+<table>
+<tr><th>Density (lb per cubic foot)</th><th>Class</th></tr>
+<tr><td>Less than 1</td><td>400</td></tr><tr><td>1 to under 2</td><td>300</td></tr><tr><td>2 to under 4</td><td>250</td></tr><tr><td>4 to under 6</td><td>175</td></tr><tr><td>6 to under 8</td><td>125</td></tr><tr><td>8 to under 10</td><td>100</td></tr><tr><td>10 to under 12</td><td>92.5</td></tr><tr><td>12 to under 15</td><td>85</td></tr><tr><td>15 to under 22.5</td><td>70</td></tr><tr><td>22.5 to under 30</td><td>65</td></tr><tr><td>30 to under 35</td><td>60</td></tr><tr><td>35 to under 50</td><td>55</td></tr><tr><td>50 or more</td><td>50</td></tr>
+</table>
+<p>For dense freight, such as metal parts, stone or canned goods, that can mean a lower class than before. For light freight, density-based items replaced some old fixed classes, so it's worth re-checking anything you used to ship at a habitual class.</p>
+
+<h2>How to measure density correctly</h2>
+<ol>
+<li><b>Weigh the whole handling unit</b>, including pallet, wrap and corner boards.</li>
+<li><b>Measure the extremes.</b> Length and width at the widest point (overhang counts), and height from the floor to the highest point.</li>
+<li><b>Calculate cubic feet:</b> L × W × H in inches ÷ 1,728.</li>
+<li><b>Divide weight by cubic feet.</b> A 48 × 40 × 48 inch pallet weighing 600 lb is 53.3 ft³, or 11.25 PCF, which is class 92.5.</li>
+</ol>
+<p>The <a href="../tools/freight-class-calculator.html">freight class calculator</a> does this for multiple handling units at once and highlights your tier.</p>
+
+<h2>Avoiding reclasses</h2>
+<ul>
+<li>Put the correct NMFC item number and class on the bill of lading, not just a description.</li>
+<li>Photograph each pallet next to a tape measure before pickup. It's your evidence if you dispute a reclass.</li>
+<li>Square off the load. A single protruding box can add inches to a dimension and drop you a tier.</li>
+<li>Many carriers measure freight with automated dimensioning systems, so assume they'll find any discrepancy.</li>
+</ul>
+
+<h2>Class isn't the whole price</h2>
+<p>Lane, weight break, fuel surcharge and accessorials (liftgate, residential delivery, inside delivery, appointments) all add to the final invoice. When you request quotes, list every accessorial up front. It's the single best way to make the quote match the bill.</p>

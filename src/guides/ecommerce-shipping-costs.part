@@ -1,0 +1,35 @@
+<!--META {"slug":"ecommerce-shipping-costs","title":"Cutting shipping costs for small online sellers","desc":"Ten practical levers for e-commerce shipping: packaging, DIM divisors, service mix, zones, cubic pricing, thresholds, surcharges, audits and returns.","read":8,"related":["tools/dimensional-weight-calculator.html","tools/package-size-checker.html","business"],"faq":[["Should I offer free shipping?","Usually as a threshold, not on every order. Set the free-shipping minimum a little above your average order value so it lifts basket size while the extra margin covers the label."],["When does a 3PL make sense?","When you're spending real hours packing, need inventory closer to customers to cut zones, or want access to the 3PL's carrier rates. Many sellers look at it from a few hundred orders a month."]]} -->
+<p>Shipping is often a small online seller's second-biggest cost after the product itself. The good news: most of it is controllable. These ten levers are ordered roughly from easiest to most involved.</p>
+
+<h2>1. Right-size your packaging</h2>
+<p>Dimensional weight means box size often matters more than weight. Stock a few box and mailer sizes that fit your best sellers, and check each one in the <a href="../tools/dimensional-weight-calculator.html">DIM weight calculator</a>. Cutting an inch of height across thousands of orders adds up quickly.</p>
+
+<h2>2. Use the right service for the parcel</h2>
+<p>Light parcels (under about a pound) are usually cheapest with postal or economy ground services. Heavier boxes over short distances often favour UPS or FedEx Ground. Don't default to one carrier; compare by weight band.</p>
+
+<h2>3. Get discounted rates without volume</h2>
+<p>Shipping platforms pass on pre-negotiated commercial rates that individual small shippers can't get on their own, often far below retail counter prices. Some are free and earn from carrier partnerships; others charge a monthly fee for automation features.</p>
+
+<h2>4. Try cubic pricing for small heavy items</h2>
+<p>USPS Priority Mail Cubic prices small parcels by volume tier rather than weight. For dense items in small boxes, such as supplements, tools and books, it can beat weight-based rates substantially. Check that your platform offers it.</p>
+
+<h2>5. Negotiate the things that matter</h2>
+<p>Once you ship regularly, negotiate more than the base discount: the <b>DIM divisor</b>, residential and delivery-area surcharges, fuel surcharge caps, and minimum charges. A divisor change from 139 to 166 is worth about 16% on every DIM-priced box. Our <a href="../business.html">pricing program</a> request connects you with providers that negotiate.</p>
+
+<h2>6. Ship from closer to your customers</h2>
+<p>Parcel prices rise with <b>zone</b> (distance). If most customers are on the opposite coast, storing inventory in a second warehouse or with a 3PL can cut the zone, and the cost, on every order.</p>
+
+<h2>7. Price shipping with intent</h2>
+<ul><li>Set a free-shipping threshold slightly above your average order value.</li><li>Offer a paid express option, since customers who need speed will pay for it.</li><li>Show live carrier rates at checkout for heavy or oversized items so you don't absorb surprises.</li></ul>
+
+<h2>8. Plan for surcharges and peak season</h2>
+<p>Carriers add residential, additional-handling, large-package and peak-season surcharges. Peak fees typically run from autumn through mid-January. Check every box against the <a href="../tools/package-size-checker.html">size checker</a>: a carton just over a size threshold can trigger charges far bigger than the base rate.</p>
+
+<h2>9. Audit invoices</h2>
+<p>Address-correction fees, duplicate charges, incorrect DIM measurements and residential fees on business addresses all slip through. Review invoices monthly, or use an audit service that takes a share of recovered refunds.</p>
+
+<h2>10. Make returns cheaper</h2>
+<p>Returns can cost more than the outbound shipment. Use clearer product information and sizing to prevent them. Offer drop-off returns over pickup, consolidate returns, and consider letting customers keep low-value items when the return label costs more than the product is worth.</p>
+
+<h2>Know your numbers</h2>
+<p>Track shipping cost as a percentage of order value, by carrier and by zone. Without that, it's impossible to tell which of these levers is worth pulling first.</p>

@@ -1,0 +1,36 @@
+<!--META {"slug":"landed-cost","title":"Landed cost: duty, tax and fees before your goods arrive","desc":"How to calculate the full cost of importing: customs value, CIF vs FOB, duty, VAT/GST, broker and processing fees, currency, and cost per unit.","read":8,"related":["tools/landed-cost-calculator.html","tools/currency-converter.html","tools/incoterms.html"],"faq":[["Can businesses recover import VAT?","In many VAT countries, VAT-registered businesses can reclaim import VAT through their VAT return, so it's a cash-flow cost rather than a true cost. Duty is not recoverable."],["How do I split freight across products?","Allocate shared costs by value, weight or volume. Value is simplest; weight or volume is fairer when products differ a lot in size or density."]]} -->
+<p>A product that costs $8 from the factory isn't an $8 product once it's on your shelf. <b>Landed cost</b> is the full price of getting it there: the goods, freight, insurance, duties, taxes and fees. Pricing without it is how importers lose margin without noticing.</p>
+
+<h2>The building blocks</h2>
+<table>
+<tr><th>Component</th><th>What it is</th></tr>
+<tr><td>Goods value</td><td>The invoice price paid to the supplier</td></tr>
+<tr><td>Freight</td><td>Transport to the destination: ocean, air, truck or courier</td></tr>
+<tr><td>Insurance</td><td>Cargo insurance, often estimated at a fraction of a percent of value</td></tr>
+<tr><td>Duty</td><td>Customs duty at the rate for the product's HS code and origin</td></tr>
+<tr><td>Import tax</td><td>VAT or GST charged by the destination country</td></tr>
+<tr><td>Fees</td><td>Customs broker fees, carrier disbursement fees, government processing fees, port and terminal charges</td></tr>
+</table>
+
+<h2>Step 1: find the customs value</h2>
+<p>Most countries charge duty on the <b>CIF value</b>: cost, insurance and freight to the border. Some, including the United States, Canada and Australia, use the <b>transaction or FOB value</b>, the goods without international freight. The same duty rate produces a smaller bill on an FOB basis.</p>
+
+<h2>Step 2: apply the duty rate</h2>
+<p>Look up the HS code in the destination tariff. Use the lowest rate you legitimately qualify for: a free-trade-agreement rate needs proof of origin. Watch for additional duties on top of the standard rate, such as anti-dumping duties or trade-remedy tariffs, which can be much larger than the base rate.</p>
+
+<h2>Step 3: add import VAT or GST</h2>
+<p>In most VAT countries, import VAT is charged on the customs value <em>plus</em> duty. Using the method the US International Trade Administration teaches: a $13,500 CIF shipment with 5% duty pays $675 in duty, and VAT at 19% is charged on $14,175, which is $2,693.25. The landed cost before fees is $16,868.25.</p>
+
+<h2>Step 4: add the fees</h2>
+<p>Couriers that pay duties on your behalf usually charge a disbursement or advancement fee. Formal entries carry broker fees, and some countries add processing fees: the US Merchandise Processing Fee and Harbor Maintenance Fee on ocean imports, for example. Ocean imports also pick up destination terminal handling, documentation and delivery charges.</p>
+
+<h2>Step 5: convert and allocate</h2>
+<p>Customs converts foreign-currency invoices at an official rate, which may be published weekly. For planning, a daily reference rate is close enough. If one shipment carries several products, allocate freight, insurance and fees across them by value, weight or volume to get a per-unit landed cost you can price from.</p>
+
+<h2>A worked import</h2>
+<p>100 units at $50 = $5,000 of goods, $650 freight, $28 insurance, 4% duty on CIF, 20% VAT, and $85 in broker fees:</p>
+<ul><li>CIF = $5,678, so duty = $227.12</li><li>VAT = ($5,678 + $227.12) × 20% = $1,181.02</li><li>Landed cost = $5,000 + $650 + $28 + $227.12 + $1,181.02 + $85 = <b>$7,171.14</b>, or <b>$71.71 per unit</b></li></ul>
+<p>If you're VAT-registered and can reclaim import VAT, your true cost is $5,990.12, or $59.90 per unit. Both numbers matter: one for cash flow, one for margin.</p>
+
+<h2>Run your own numbers</h2>
+<p>The <a href="../tools/landed-cost-calculator.html">landed cost calculator</a> applies CIF or FOB valuation, the right tax base for common destinations, and live exchange rates. Treat it as a planning tool and confirm rates with a licensed customs broker before you commit to a price.</p>
